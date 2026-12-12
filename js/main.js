@@ -106,7 +106,7 @@
       'cdm.card.title': 'Caucasus — latest release',
       'cdm.card.body': 'The download is hosted on Modsfire. Click the button below to get the latest build.',
       'cdm.btn.primary': 'Download',
-      'cdm.pill.version': 'Version 2.8',
+      'cdm.pill.version': 'Version 2.9.1',
       'cdm.pill.game': 'ETS2 1.62',
       'cdm.pill.size': '333 MB',
       'cdm.req.dlc.value': 'All DLC',
