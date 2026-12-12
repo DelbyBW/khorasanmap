@@ -214,7 +214,7 @@
       'cdm.card.title': 'Caucasus — آخرین نسخه',
       'cdm.card.body': 'فایل در Modsfire میزبانی می‌شود. برای دریافت آخرین نسخه روی دکمهٔ زیر کلیک کنید.',
       'cdm.btn.primary': 'دانلود',
-      'cdm.pill.version': 'نسخه: 2.8',
+      'cdm.pill.version': 'نسخه: 2.9.1',
       'cdm.pill.game': 'ETS2 1.62',
       'cdm.pill.size': 'حجم: 333 MB',
       'cdm.req.dlc.value': 'همهٔ DLCها',
