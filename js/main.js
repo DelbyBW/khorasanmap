@@ -209,9 +209,9 @@
       'dl.changelog.title': 'تغییرات',
       'dl.changelog.body': 'تاریخچهٔ نسخه‌ها همراه با اولین انتشار منتشر خواهد شد.',
 
-      'cdm.title': 'Caucasus Dream Map',
-      'cdm.lead': 'صفحهٔ دانلود Caucasus Dream Map، یک مپ گسترش‌یافته برای Euro Truck Simulator 2.',
-      'cdm.card.title': 'Caucasus — آخرین نسخه',
+      'cdm.title': 'نقشه قفقاز',
+      'cdm.lead': 'صفحهٔ دانلود قفقاز، یک مپ گسترش‌یافته برای Euro Truck Simulator 2.',
+      'cdm.card.title': 'نقشه قفقاز — آخرین نسخه',
       'cdm.card.body': 'فایل در Modsfire میزبانی می‌شود. برای دریافت آخرین نسخه روی دکمهٔ زیر کلیک کنید.',
       'cdm.btn.primary': 'دانلود',
       'cdm.pill.version': 'نسخه: ۲.۹.۱',
